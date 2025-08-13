@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim Esport Indonesia - RRQ, EVOS, BTR & Lainnya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+        }
+        
+        .team-card {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .trophy-icon {
+            color: #ffd700;
+        }
+        
+        .player-badge {
+            background-color: #4a5568;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://placehold.co/50x50" alt="Logo Blog Esport Indonesia - karakter game dengan tema merah-hitam" />
+                <h1 class="ml-3 text-xl font-bold text-gray-800">Esport ID</h1>
+            </div>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#home" class="text-gray-700 hover:text-red-500 font-medium">Home</a></li>
+                    <li><a href="#teams" class="text-gray-700 hover:text-red-500 font-medium">Teams</a></li>
+                    <li><a href="#about" class="text-gray-700 hover:text-red-500 font-medium">About</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-red-500 font-medium">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Tim Esport Terbaik Indonesia</h1>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">Mengenal lebih dalam tentang tim-tim esport profesional yang membawa nama Indonesia di kancah internasional</p>
+            <button class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full transition">Jelajahi Sekarang</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-16">
+        <section id="teams" class="mb-20">
+            <h2 class="text-3xl font-bold mb-12 text-center">Tim-Tim Esport Indonesia</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- RRQ Team Card -->
+                <div class="team-card bg-white rounded-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://placehold.co/600x400/red/white?text=RRQ" alt="Tim RRQ Esports dengan jersey merah-hitam dalam pose kemenangan" />
+                        <span class="absolute top-3 left-3 bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold">MLBB</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/40x40/red/white?text=RRQ" alt="Logo RRQ Esports" class="w-10 h-10 rounded-full mr-3" />
+                            <h3 class="text-xl font-bold">RRQ Hoshi</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4"><span class="font-semibold">Didirikan:</span> 2013</p>
+                        <div class="flex items-center mb-4 trophy-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm.707-10.293a1 1 0 00-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L9.414 11H13a1 1 0 100-2H9.414l1.293-1.293z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-sm">Juara MPL Indonesia Season 5, 7, 9</span>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-semibold mb-2">Pemain Utama:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="player-badge text-xs px-2 py-1 rounded">Lemon</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">R7</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Clay</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Alberttt</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded transition">Detail Profil</button>
+                    </div>
+                </div>
+
+                <!-- EVOS Team Card -->
+                <div class="team-card bg-white rounded-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://placehold.co/600x400/blue/white?text=EVOS" alt="Tim EVOS Esports dengan jersey biru-putih dalam pose strategi" />
+                        <span class="absolute top-3 left-3 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-bold">MLBB</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/40x40/blue/white?text=EVOS" alt="Logo EVOS Esports" class="w-10 h-10 rounded-full mr-3" />
+                            <h3 class="text-xl font-bold">EVOS Legends</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4"><span class="font-semibold">Didirikan:</span> 2016</p>
+                        <div class="flex items-center mb-4 trophy-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm.707-10.293a1 1 0 00-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L9.414 11H13a1 1 0 100-2H9.414l1.293-1.293z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-sm">Juara MPL Indonesia Season 4, MSC 2019</span>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-semibold mb-2">Pemain Utama:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="player-badge text-xs px-2 py-1 rounded">Wannn</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Antimage</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Luminaire</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Donut</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded transition">Detail Profil</button>
+                    </div>
+                </div>
+
+                <!-- BTR Team Card -->
+                <div class="team-card bg-white rounded-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://placehold.co/600x400/black/white?text=BTR" alt="Tim BTR Esports dengan jersey hitam-kuning dalam pose grup" />
+                        <span class="absolute top-3 left-3 bg-yellow-600 text-white px-3 py-1 rounded-full text-sm font-bold">Free Fire</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/40x40/black/yellow?text=BTR" alt="Logo BTR Esports" class="w-10 h-10 rounded-full mr-3" />
+                            <h3 class="text-xl font-bold">Bigetron Esports</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4"><span class="font-semibold">Didirikan:</span> 2017</p>
+                        <div class="flex items-center mb-4 trophy-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm.707-10.293a1 1 0 00-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L9.414 11H13a1 1 0 100-2H9.414l1.293-1.293z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-sm">Juara Free Fire World Series 2019</span>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-semibold mb-2">Pemain Utama:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="player-badge text-xs px-2 py-1 rounded">Zuxxy</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Luxxy</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Microboy</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Ryzen</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded transition">Detail Profil</button>
+                    </div>
+                </div>
+
+                <!-- ONIC Team Card -->
+                <div class="team-card bg-white rounded-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://placehold.co/600x400/green/white?text=ONIC" alt="Tim ONIC Esports dengan jersey hijau-hitam dalam aksi turnamen" />
+                        <span class="absolute top-3 left-3 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold">MLBB</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/40x40/green/white?text=ONIC" alt="Logo ONIC Esports" class="w-10 h-10 rounded-full mr-3" />
+                            <h3 class="text-xl font-bold">ONIC Esports</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4"><span class="font-semibold">Didirikan:</span> 2018</p>
+                        <div class="flex items-center mb-4 trophy-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm.707-10.293a1 1 0 00-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L9.414 11H13a1 1 0 100-2H9.414l1.293-1.293z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-sm">Juara MPL Indonesia Season 6, MSC 2023</span>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-semibold mb-2">Pemain Utama:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="player-badge text-xs px-2 py-1 rounded">Sanzy</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Kiboy</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">CW</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Butsss</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded transition">Detail Profil</button>
+                    </div>
+                </div>
+
+                <!-- AURA Team Card -->
+                <div class="team-card bg-white rounded-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://placehold.co/600x400/purple/white?text=AURA" alt="Tim AURA Esports dengan jersey ungu-emas dalam sesi latihan" />
+                        <span class="absolute top-3 left-3 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-bold">MLBB</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/40x40/purple/white?text=AURA" alt="Logo AURA Esports" class="w-10 h-10 rounded-full mr-3" />
+                            <h3 class="text-xl font-bold">AURA Esports</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4"><span class="font-semibold">Didirikan:</span> 2020</p>
+                        <div class="flex items-center mb-4 trophy-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm.707-10.293a1 1 0 00-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L9.414 11H13a1 1 0 100-2H9.414l1.293-1.293z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-sm">Runner-up MPL Indonesia Season 8</span>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-semibold mb-2">Pemain Utama:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="player-badge text-xs px-2 py-1 rounded">Kabuki</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">High</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Saykots</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Tazz</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded transition">Detail Profil</button>
+                    </div>
+                </div>
+
+                <!-- ALTER EGO Team Card -->
+                <div class="team-card bg-white rounded-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://placehold.co/600x400/orange/white?text=AE" alt="Tim Alter Ego Esports dengan jersey oranye-hitam dalam turnamen internasional" />
+                        <span class="absolute top-3 left-3 bg-orange-600 text-white px-3 py-1 rounded-full text-sm font-bold">MLBB</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/40x40/orange/black?text=AE" alt="Logo Alter Ego Esports" class="w-10 h-10 rounded-full mr-3" />
+                            <h3 class="text-xl font-bold">Alter Ego</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4"><span class="font-semibold">Didirikan:</span> 2019</p>
+                        <div class="flex items-center mb-4 trophy-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm.707-10.293a1 1 0 00-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L9.414 11H13a1 1 0 100-2H9.414l1.293-1.293z" clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-sm">Juara MPL Indonesia Season 8</span>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-semibold mb-2">Pemain Utama:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="player-badge text-xs px-2 py-1 rounded">Ucup</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Celiboy</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Banana</span>
+                                <span class="player-badge text-xs px-2 py-1 rounded">Lans</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded transition">Detail Profil</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="mb-20 bg-white rounded-lg p-8 shadow-md">
+            <h2 class="text-3xl font-bold mb-6">Tentang Blog Ini</h2>
+            <p class="mb-4 text-gray-700">Blog ini didedikasikan untuk menyajikan informasi lengkap tentang tim-tim esport profesional di Indonesia. Kami berkomitmen untuk memberikan update terkini tentang prestasi, roster pemain, dan perkembangan tim-tim esport tanah air.</p>
+            <p class="mb-4 text-gray-700">Esport di Indonesia telah berkembang pesat dalam beberapa tahun terakhir, dengan banyak tim yang berhasil menorehkan prestasi di kancah internasional. Blog ini hadir untuk mendokumentasikan perjalanan tersebut dan menjadi sumber informasi bagi para pecinta esport.</p>
+            <p class="text-gray-700">Kami akan terus memperbarui konten dengan informasi terbaru seputar dunia esport Indonesia. Jangan lupa untuk selalu pantau update dari kami!</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Esport ID</h3>
+                    <p class="text-gray-400">Sumber informasi terpercaya tentang tim-tim esport profesional di Indonesia.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Tautan Cepat</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#teams" class="text-gray-400 hover:text-white">Teams</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white">About</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Hubungi Kami</h3>
+                    <p class="text-gray-400 mb-2">Email: info@esportid.com</p>
+                    <p class="text-gray-400">Telepon: +62 123 4567 890</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Esport ID. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add animation to team cards when they come into view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fadeIn');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.team-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
